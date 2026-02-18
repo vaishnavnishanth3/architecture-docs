@@ -9,6 +9,7 @@ This repository serves as a centralized knowledge base for architectural decisio
 ## 📖 Table of Contents
 
 ### Core Architecture
+
 - **[Architecture Overview](architecture/architecture-overview.md)**  
   High-level overview of the system architecture, key design principles, and architectural patterns
 
@@ -25,6 +26,7 @@ This repository serves as a centralized knowledge base for architectural decisio
   Infrastructure setup, cloud resources, networking, and deployment architecture
 
 ### Operations & Maintenance
+
 - **[Operations](architecture/operations.md)**  
   Day-to-day operational procedures, monitoring, and maintenance guidelines
 
@@ -43,6 +45,7 @@ This repository serves as a centralized knowledge base for architectural decisio
 ## 🤝 Contributing
 
 When updating or adding documentation:
+
 - Keep documentation clear, concise, and up-to-date
 - Use diagrams where appropriate to illustrate complex concepts
 - Follow the existing structure and formatting conventions
@@ -71,4 +74,4 @@ architecture/
 
 ---
 
-*Last updated: February 2026*
+_Last updated: February 2026_
